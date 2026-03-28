@@ -34,9 +34,7 @@ The papers rely primarily on the following source families:
 
 The analytical text, structure, assumptions, tables, and scenario logic in this repository are original work. No open-source or Creative Commons licence is granted for full-text reuse. Reasonable excerpts may be quoted for research, teaching, internal business use, or policy discussion with attribution. Substantial reuse should credit the author and, where feasible, request permission. Nothing in this repository constitutes legal advice.
 
-4. Copyright and reuse
-
-© 2025 Andrea Trenti. All rights reserved.
+© 2026 Andrea Trenti. All rights reserved.
 • The analytical texts, tables and structure of the indicators are original works protected by copyright.
 • The underlying statistical data remain the property of their respective institutions (World Bank, IMF, industry associations, etc.) and are used exclusively for analytical and educational purposes.
 • No open-source or Creative Commons licence is granted for the full reuse of the texts; any substantial reuse requires the author’s permission.
